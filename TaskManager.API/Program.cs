@@ -106,7 +106,7 @@ builder.Services.AddSwaggerGen(options =>
     {
         Title = "Görev Yöneticisi API",
         Version = "v1",
-        Description = "PITON Technology Backend Developer Intern Case Study"
+        Description = "Görev yönetimi ve takip sistemi REST API"
     });
 
     options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
