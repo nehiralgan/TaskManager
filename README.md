@@ -1,6 +1,6 @@
 # Görev Yöneticisi (Task Manager) API
 
-Kullanıcıların günlük, haftalık ve aylık periyotlarda görevlerini planlayabildiği, takip edebildiği ve tamamlanma oranlarını raporlayabildiği **.NET 8** tabanlı RESTful Web API projesidir.
+Kullanıcıların günlük, haftalık ve aylık periyotlarda görevlerini planlayabildiği, takip edebildiği ve tamamlanma oranlarını raporlayabildiği .NET 8 tabanlı RESTful Web API projesidir.
 
 ---
 
@@ -54,9 +54,9 @@ Proje, bağımlılıkların dıştan içe doğru aktığı **Clean Architecture*
 
 Bilgisayarınızda **Docker Desktop** kurulu ve çalışır durumdaysa, proje ana dizininde tek komutla hem PostgreSQL veritabanını hem de API uygulamasını ayağa kaldırabilirsiniz:
 
-    ```
+    
     docker compose up -d --build
-    ```
+    
 
 Uygulama ayağa kalktığında (veritabanı migration işlemleri otomatik uygulanır):
 * **Swagger UI:** `http://localhost:8080/swagger`
@@ -64,15 +64,15 @@ Uygulama ayağa kalktığında (veritabanı migration işlemleri otomatik uygula
 
 Sistemi durdurmak için:
 
-    ```
+    
     docker compose down
-    ```
+    
 
 ### 2. Birim Testlerini Çalıştırma
 
-    ```
+    
     dotnet test
-    ```
+    
 
 ---
 
